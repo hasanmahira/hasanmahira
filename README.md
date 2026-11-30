@@ -25,6 +25,11 @@ I design and build backend and AI systems — from architecture through implemen
 
 More case studies on **[matesh.dev](https://matesh.dev)**.
 
+## Open source contributions
+
+- **[Celery](https://github.com/celery/celery)**: [Requeue an acks_late task when storing STARTED fails with a retryable backend error (#11014)](https://github.com/celery/celery/pull/11014), merged. Fixes a 3-year-old bug (#8588): during a result backend outage, workers acked and lost tasks without running them. The worker now retries storing task state with a bounded backoff, stops before the task's time limit, and requeues tasks that never ran.
+- **[tRPC](https://github.com/trpc/trpc)**: [docs: document content-type mapping and link compatibility (#7619)](https://github.com/trpc/trpc/pull/7619), merged. How the HTTP adapter picks a content-type handler, the 405/415 responses, and which links can send FormData and binary inputs.
+
 ## Tech stack
 
 | | |
